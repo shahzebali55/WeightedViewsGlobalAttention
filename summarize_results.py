@@ -1,16 +1,4 @@
-"""
-Step 3: collect the results of all runs and make the tables (mean +/- std over seeds).
 
-python summarize_results.py --runs runs --out results
-
-Writes:
-    results/summary.csv          one row per ablation, mean and std of every property over seeds,
-                                 plus parameters, time per epoch, inference time, memory and views per molecule
-    results/scaling.csv          views and inference time against molecule size (averaged over seeds)
-    results/scaling.png          plot of the same (if matplotlib is installed)
-    results/main_table.tex       rows for Table 2 of the paper (model "full")
-    results/ablation_table.tex   ablation table (all ablations, mean +/- std)
-"""
 
 import argparse
 import glob
