@@ -15,7 +15,7 @@ The method describes each molecule by a set of weighted, atom-centered *views*. 
 | `qm9data_processing.py` | Reads the QM9 `.xyz` files and extracts the atoms (with their 3D coordinates) and the 12 target properties. |
 | `qm9_weightedviews.py` | Generates the weighted views and their weights for each molecule. |
 | `qm9_additional.py` | Single-atom properties (electronegativity, atomic mass, valence electrons, group number, covalent radius, first ionization energy, electron affinity, atomic volume). |
-| `qm9_analysis.ipynb` | The original analysis notebook (kept for reference). |
+| `qm9_analysis.ipynb` | The original analysis notebook. |
 | `qm9_sample_dataset/` | 500 sample molecules from QM9 for a quick test. |
 | `docs/qm9_file_structure.md` | Description of the QM9 `.xyz` file format and units. |
 
