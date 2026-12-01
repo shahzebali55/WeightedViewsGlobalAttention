@@ -1,26 +1,5 @@
-"""
-Step 1: read all QM9 molecules and build the weighted views once, then save them to a cache file.
 
-Building views is the slowest part of the pipeline, so it is done once and reused by every
-training run (all seeds and all ablations that use the same view settings).
 
-Examples
---------
-# all molecules, split views, all atoms as origins (main model)
-python prepare_views.py --data-dir qm9_data --out cache/views_split.npz
-
-# all molecules, original views without the extra split (ablation "no_split")
-python prepare_views.py --data-dir qm9_data --out cache/views_nosplit.npz --no-splitx
-
-# carbon atoms only as origins (ablation "carbon_origins")
-python prepare_views.py --data-dir qm9_data --out cache/views_carbon.npz --carbon-origins
-
-# leave out the 3054 molecules that failed the QM9 consistency check
-python prepare_views.py --data-dir qm9_data --out cache/views_split.npz --exclude-file uncharacterized.txt
-
-# quick test on the 500 sample molecules
-python prepare_views.py --data-dir qm9_sample_dataset --out cache/sample_split.npz
-"""
 
 import argparse
 import os
