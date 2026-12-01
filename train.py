@@ -1,29 +1,4 @@
-"""
-Step 2: train and evaluate one model (one ablation, one random seed).
 
-Data split (fixed by --split-seed, the same for every run):
-    110,000 molecules for training, 10,000 for validation, the rest for testing.
-The validation set is used to pick the best epoch. The test set is used ONCE, at the end.
-
-Ablations (--ablation):
-    full            split views + global token + atomic properties   (proposed model)
-    no_split        original views without the extra split            (needs a cache built with --no-splitx)
-    no_global_token mean of atom outputs instead of a global token
-    no_atom_props   only period, group and coordinates, no atomic properties
-    carbon_origins  only carbon atoms as origins                       (needs a cache built with --carbon-origins)
-    uniform_weights plain average over views instead of the weighted sum
-    max_views       element-wise maximum over views instead of the weighted sum
-    legacy          exact model from the original notebook (for comparison with old results)
-
-Examples
---------
-python train.py --cache cache/views_split.npz   --ablation full            --seed 1
-python train.py --cache cache/views_nosplit.npz --ablation no_split        --seed 1
-python train.py --cache cache/views_split.npz   --ablation no_global_token --seed 1
-
-# quick test on the sample data
-python train.py --cache cache/sample_split.npz --n-train 350 --n-val 50 --epochs 2
-"""
 
 import argparse
 import json
