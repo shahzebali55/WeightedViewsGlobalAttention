@@ -37,7 +37,7 @@ Extract it to a folder (for example `qm9_data/`) and set `directory_path` in the
 
 ## How to run
 
-**Quick test on the sample data (a few minutes on a laptop):**
+**Quick test on the sample data:**
 
 ```bash
 python prepare_views.py --data-dir qm9_sample_dataset --out cache/sample_split.npz
@@ -47,7 +47,7 @@ python train.py --cache cache/sample_split.npz --n-train 350 --n-val 50 --epochs
 **Full experiments for the paper:**
 
 1. Download and extract QM9 to `qm9_data/` (see above). Optionally download `uncharacterized.txt` from the same figshare collection to leave out the 3,054 molecules that failed the QM9 consistency check.
-2. Build the view caches once (this is the slow, CPU-only step):
+2. Build the view caches once:
    ```bash
    python prepare_views.py --data-dir qm9_data --out cache/views_split.npz --exclude-file uncharacterized.txt
    ```
