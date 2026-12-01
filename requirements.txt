@@ -1,0 +1,9 @@
+# Python packages used by qm9_analysis.ipynb and the helper modules.
+# Versions are not pinned here; add the versions you used for the paper results.
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+tensorflow>=2.16
+jupyter

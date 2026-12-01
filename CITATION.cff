@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "WeightedViewsGlobalAttention"
+authors:
+  - family-names: "Ali"
+    given-names: "Muhammad Shahzeb"
+    affiliation: "Department of Mathematics, Ohio University"
+  - family-names: "Bano"
+    given-names: "Shahtaj"
+    affiliation: "Department of Mathematics, RMIT University"
+repository-code: "https://github.com/shahzebali55/WeightedViewsGlobalAttention"
+preferred-citation:
+  type: article
+  title: "Weighted Molecular Views with Global Attention Tokens"
+  authors:
+    - family-names: "Ali"
+      given-names: "Muhammad Shahzeb"
+    - family-names: "Bano"
+      given-names: "Shahtaj"
+  year: 2026
+  notes: "Manuscript submitted. Update with journal, volume and DOI after publication."
