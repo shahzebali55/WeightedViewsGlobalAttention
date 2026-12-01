@@ -76,18 +76,4 @@ Or run everything (main model + all ablations, 5 seeds) with `bash run_all.sh`.
 | `max_views` | element-wise maximum over views instead of the weighted sum | `views_split.npz` |
 | `legacy` | exact model from the original notebook, for comparison | `views_split.npz` |
 
-**Settings:** 3 Transformer blocks, d_k = 32, d_ff = 64, AdamW (learning rate 0.002), batch size 32, up to 200 epochs, MAE loss on targets scaled to mean 0 and standard deviation 1 (all 12 targets predicted by one model). Errors are reported in meV for energies, D for μ, bohr³ for α, bohr² for R² and cal/(mol K) for C_v. Each run also reports the HOMO–LUMO gap computed as predicted LUMO − predicted HOMO, the number of parameters, the training time per epoch and the number of views per molecule.
 
-## Citation
-
-If you use this code, please cite:
-
-> M. S. Ali and S. Bano, "Weighted Molecular Views with Global Attention Tokens" (2026, submitted).
-
-The QM9 dataset should also be cited:
-
-> R. Ramakrishnan, P. O. Dral, M. Rupp, and O. A. von Lilienfeld, "Quantum chemistry structures and properties of 134 kilo molecules," *Scientific Data* **1**, 140022 (2014). https://doi.org/10.1038/sdata.2014.22
-
-## Contact
-
-Muhammad Shahzeb Ali, ma972121@ohio.edu
