@@ -1,7 +1,4 @@
-#!/usr/bin/env bash
-# Run every experiment for the paper: main model and all ablations, 5 seeds each.
-# Edit DATA, SEEDS and ABLATIONS below as needed. Each run on full QM9 can take many hours on a GPU,
-# so you may prefer to run the lines in parallel on several machines.
+
 set -e
 
 DATA=qm9_data                     # folder with the full QM9 .xyz files
