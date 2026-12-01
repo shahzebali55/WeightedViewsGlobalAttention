@@ -10,7 +10,6 @@ The method describes each molecule by a set of weighted, atom-centered *views*. 
 |---|---|
 | `prepare_views.py` | Step 1: reads all QM9 molecules, builds the weighted views once and saves them to a cache file. |
 | `train.py` | Step 2: trains and tests one model (one ablation, one seed) with a fixed 110k / 10k / rest split. Saves the test errors, predictions and training history. |
-| `summarize_results.py` | Step 3: collects all runs and writes tables with mean ± standard deviation over seeds. |
 | `run_all.sh` | Runs everything (main model and all ablations, 5 seeds). |
 | `qm9_model.py` | The model: Transformer encoder with a global token for each view, weighted sum over views, and the second network. |
 | `qm9data_processing.py` | Reads the QM9 `.xyz` files and extracts the atoms (with their 3D coordinates) and the 12 target properties. |
