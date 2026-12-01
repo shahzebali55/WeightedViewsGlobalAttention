@@ -1,20 +1,4 @@
-"""
-Model: Transformer encoder with a global token, applied to every weighted view of a molecule.
 
-Input shapes (batch B, views V, atoms A=29, features F):
-    weights : (B, V)          view weights (0 for padded views)
-    atoms   : (B, V, A, F)    atom features; padded atoms are all zeros
-
-Two encoder versions are available:
-    "global"  : one learnable global token is placed in front of the atoms once and passes through
-                all L blocks; padded atoms are masked in every block (as described in the paper).
-    "mean"    : no global token; the view representation is the mean of the atom outputs
-                (ablation "no_global_token").
-    "legacy"  : exact behavior of the original notebook (qm9_analysis.ipynb). Note that in that
-                code every block adds a NEW global token, the read-out token has passed through only
-                the last block, and padded atoms are only masked in the first block. Kept so the
-                old results can be compared with the corrected model.
-"""
 
 import tensorflow as tf
 from tensorflow import keras
