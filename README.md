@@ -30,7 +30,7 @@ pip install -r requirements.txt
 
 ## Data
 
-A small sample (500 molecules) is included in `qm9_sample_dataset/`, so the notebook runs out of the box.
+
 
 To reproduce the results in the paper, download the full QM9 dataset (`dsgdb9nsd.xyz.tar.bz2`, about 134k molecules) from the official figshare collection:
 https://figshare.com/collections/Quantum_chemistry_structures_and_properties_of_134_kilo_molecules/978904
