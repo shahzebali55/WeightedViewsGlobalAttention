@@ -5,9 +5,7 @@ from tensorflow import keras
 from tensorflow.keras import layers, regularizers
 
 
-# ---------------------------------------------------------------------------
-# Corrected encoder (default)
-# ---------------------------------------------------------------------------
+
 
 class SelfAttention(layers.Layer):
     """Single-head scaled dot-product self-attention with key masking, residual and LayerNorm."""
@@ -89,9 +87,7 @@ class ViewEncoder(layers.Layer):
         return tf.reshape(out, [b, v, self.feature_dim])
 
 
-# ---------------------------------------------------------------------------
-# Legacy encoder: faithful port of the original notebook layers
-# ---------------------------------------------------------------------------
+
 
 class LegacyAttentionWithGlobalToken(layers.Layer):
     def __init__(self, d_k=32, d_v=16, **kwargs):
